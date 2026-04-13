@@ -1,27 +1,4 @@
-# SkyStudio Agentic Test Uygulaması V1
-
-Bu proje, mevcut v0 login demosunu bozmeden V1 seviyesine çıkarır:
-
-- Tester doğal dil/checklist metni girer.
-- Sistem önce yapılandırılmış test planı üretir.
-- Plan UI'da görünür.
-- Kullanıcı `Run` ile planı başlatır.
-- Runner adımları sırayla uygular.
-- Video/screenshot/log/trace/response artifact'leri toplanır.
-- Planner + executor token kullanımı gösterilir.
-
-Bu sürüm **otomatik PASS/PARTIAL/FAIL üretmez**. Nihai değerlendirme tester'a bırakılır.
-
-## V0 -> V1 Neler Eklendi
-
-- `POST /api/agent/plan` endpoint'i
-- Plan görünümü + explicit `Run` butonu
-- `idle | planning | running | done | error` run durumu
-- Checklist planner/parser katmanı (OpenAI + fallback parser)
-- Test runner katmanı (item bazlı sıralı yürütme)
-- UI-first surface navigation helper'ları + URL fallback
-- Item ve run bazlı evidence kayıtları
-- Planner/executor token paneli (maliyet hesabı yok)
+# SkyStudio Agentic Test Uygulaması 
 
 ## Mimari Katmanlar
 
